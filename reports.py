@@ -70,7 +70,7 @@ def deliver_due(db, queue, now):
     with db:
         jobs = db.execute(
             "SELECT id FROM deliveries WHERE queue = ? AND delivered_at IS NULL "
-            "AND scheduled_at <= ? ORDER BY scheduled_at, id",
+            "AND scheduled_at < ? ORDER BY scheduled_at, id",
             (queue, now),
         ).fetchall()
         for (job_id,) in jobs:
