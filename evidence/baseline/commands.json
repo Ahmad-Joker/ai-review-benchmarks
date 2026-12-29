@@ -1,0 +1,106 @@
+[
+  {
+    "cmd": [
+      "<python>",
+      "console.py",
+      "--db",
+      "<tmp>\\reports.sqlite",
+      "schedule",
+      "Weekly orders",
+      "1700000000"
+    ],
+    "exit_code": 0,
+    "stdout": "1\n",
+    "stderr": ""
+  },
+  {
+    "cmd": [
+      "<python>",
+      "console.py",
+      "--db",
+      "<tmp>\\reports.sqlite",
+      "work",
+      "--queue",
+      "reports",
+      "--now",
+      "1700000001"
+    ],
+    "exit_code": 0,
+    "stdout": "1\n",
+    "stderr": ""
+  },
+  {
+    "cmd": [
+      "<python>",
+      "console.py",
+      "--db",
+      "<tmp>\\reports.sqlite",
+      "summary"
+    ],
+    "exit_code": 0,
+    "stdout": "{\"delivered\": 1, \"pending\": 0}\n",
+    "stderr": ""
+  },
+  {
+    "cmd": [
+      "<python>",
+      "console.py",
+      "--db",
+      "<tmp>\\reports.sqlite",
+      "history",
+      "--limit",
+      "10"
+    ],
+    "exit_code": 0,
+    "stdout": "{\"rows\": [[1, \"Weekly orders\", 1700000000]], \"next_cursor\": null}\n",
+    "stderr": ""
+  },
+  {
+    "cmd": [
+      "<python>",
+      "console.py",
+      "--db",
+      "<tmp>\\reports.sqlite",
+      "export"
+    ],
+    "exit_code": 0,
+    "stdout": "id,report,scheduled_at\n\n1,Weekly orders,1700000000\n\n",
+    "stderr": ""
+  },
+  {
+    "cmd": [
+      "<python>",
+      "console.py",
+      "--db",
+      "<tmp>\\reports.sqlite",
+      "archive"
+    ],
+    "exit_code": 0,
+    "stdout": "[[1, \"Weekly orders\", 1700000000]]\n",
+    "stderr": ""
+  },
+  {
+    "cmd": [
+      "<python>",
+      "aws/deploy.py",
+      "package",
+      "--output",
+      "<tmp>\\review-bench-stack.json"
+    ],
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "cmd": [
+      "<python>",
+      "aws/deploy.py",
+      "smoke",
+      "--template",
+      "<tmp>\\review-bench-stack.json"
+    ],
+    "exit_code": 0,
+    "stdout": "{\n  \"commit\": \"79d03777827b88aa23ee9309ebefab5f9766cd09\",\n  \"request_id\": \"local-smoke\",\n  \"report\": \"Weekly orders\",\n  \"delivered_this_run\": 1,\n  \"receipt_at\": 101,\n  \"summary\": {\n    \"delivered\": 1,\n    \"pending\": 0\n  }\n}\n",
+    "stderr": ""
+  }
+]

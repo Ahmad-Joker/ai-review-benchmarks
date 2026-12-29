@@ -1,0 +1,414 @@
+{
+  "conditions": {
+    "code-only": {
+      "cells": [
+        {
+          "attempt_id": null,
+          "case": "01",
+          "counts": null,
+          "detected": [],
+          "missed": [],
+          "problems": [],
+          "provider": "coderabbit",
+          "retries": 0,
+          "status": "unattempted"
+        },
+        {
+          "attempt_id": null,
+          "case": "02",
+          "counts": null,
+          "detected": [],
+          "missed": [],
+          "problems": [],
+          "provider": "coderabbit",
+          "retries": 0,
+          "status": "unattempted"
+        },
+        {
+          "attempt_id": null,
+          "case": "03",
+          "counts": null,
+          "detected": [],
+          "missed": [],
+          "problems": [],
+          "provider": "coderabbit",
+          "retries": 0,
+          "status": "unattempted"
+        },
+        {
+          "attempt_id": null,
+          "case": "04",
+          "counts": null,
+          "detected": [],
+          "missed": [],
+          "problems": [],
+          "provider": "coderabbit",
+          "retries": 0,
+          "status": "unattempted"
+        },
+        {
+          "attempt_id": null,
+          "case": "05",
+          "counts": null,
+          "detected": [],
+          "missed": [],
+          "problems": [],
+          "provider": "coderabbit",
+          "retries": 0,
+          "status": "unattempted"
+        },
+        {
+          "attempt_id": null,
+          "case": "06",
+          "counts": null,
+          "detected": [],
+          "missed": [],
+          "problems": [],
+          "provider": "coderabbit",
+          "retries": 0,
+          "status": "unattempted"
+        },
+        {
+          "attempt_id": null,
+          "case": "07",
+          "counts": null,
+          "detected": [],
+          "missed": [],
+          "problems": [],
+          "provider": "coderabbit",
+          "retries": 0,
+          "status": "unattempted"
+        },
+        {
+          "attempt_id": null,
+          "case": "08",
+          "counts": null,
+          "detected": [],
+          "missed": [],
+          "problems": [],
+          "provider": "coderabbit",
+          "retries": 0,
+          "status": "unattempted"
+        },
+        {
+          "attempt_id": null,
+          "case": "H1",
+          "counts": null,
+          "detected": [],
+          "missed": [],
+          "problems": [],
+          "provider": "coderabbit",
+          "retries": 0,
+          "status": "unattempted"
+        },
+        {
+          "attempt_id": null,
+          "case": "01",
+          "counts": null,
+          "detected": [],
+          "missed": [],
+          "problems": [],
+          "provider": "greptile",
+          "retries": 0,
+          "status": "unattempted"
+        },
+        {
+          "attempt_id": null,
+          "case": "02",
+          "counts": null,
+          "detected": [],
+          "missed": [],
+          "problems": [],
+          "provider": "greptile",
+          "retries": 0,
+          "status": "unattempted"
+        },
+        {
+          "attempt_id": null,
+          "case": "03",
+          "counts": null,
+          "detected": [],
+          "missed": [],
+          "problems": [],
+          "provider": "greptile",
+          "retries": 0,
+          "status": "unattempted"
+        },
+        {
+          "attempt_id": null,
+          "case": "04",
+          "counts": null,
+          "detected": [],
+          "missed": [],
+          "problems": [],
+          "provider": "greptile",
+          "retries": 0,
+          "status": "unattempted"
+        },
+        {
+          "attempt_id": null,
+          "case": "05",
+          "counts": null,
+          "detected": [],
+          "missed": [],
+          "problems": [],
+          "provider": "greptile",
+          "retries": 0,
+          "status": "unattempted"
+        },
+        {
+          "attempt_id": null,
+          "case": "06",
+          "counts": null,
+          "detected": [],
+          "missed": [],
+          "problems": [],
+          "provider": "greptile",
+          "retries": 0,
+          "status": "unattempted"
+        },
+        {
+          "attempt_id": null,
+          "case": "07",
+          "counts": null,
+          "detected": [],
+          "missed": [],
+          "problems": [],
+          "provider": "greptile",
+          "retries": 0,
+          "status": "unattempted"
+        },
+        {
+          "attempt_id": null,
+          "case": "08",
+          "counts": null,
+          "detected": [],
+          "missed": [],
+          "problems": [],
+          "provider": "greptile",
+          "retries": 0,
+          "status": "unattempted"
+        },
+        {
+          "attempt_id": null,
+          "case": "H1",
+          "counts": null,
+          "detected": [],
+          "missed": [],
+          "problems": [],
+          "provider": "greptile",
+          "retries": 0,
+          "status": "unattempted"
+        },
+        {
+          "attempt_id": null,
+          "case": "01",
+          "counts": null,
+          "detected": [],
+          "missed": [],
+          "problems": [],
+          "provider": "proofline",
+          "retries": 0,
+          "status": "unattempted"
+        },
+        {
+          "attempt_id": null,
+          "case": "02",
+          "counts": null,
+          "detected": [],
+          "missed": [],
+          "problems": [],
+          "provider": "proofline",
+          "retries": 0,
+          "status": "unattempted"
+        },
+        {
+          "attempt_id": null,
+          "case": "03",
+          "counts": null,
+          "detected": [],
+          "missed": [],
+          "problems": [],
+          "provider": "proofline",
+          "retries": 0,
+          "status": "unattempted"
+        },
+        {
+          "attempt_id": null,
+          "case": "04",
+          "counts": null,
+          "detected": [],
+          "missed": [],
+          "problems": [],
+          "provider": "proofline",
+          "retries": 0,
+          "status": "unattempted"
+        },
+        {
+          "attempt_id": null,
+          "case": "05",
+          "counts": null,
+          "detected": [],
+          "missed": [],
+          "problems": [],
+          "provider": "proofline",
+          "retries": 0,
+          "status": "unattempted"
+        },
+        {
+          "attempt_id": null,
+          "case": "06",
+          "counts": null,
+          "detected": [],
+          "missed": [],
+          "problems": [],
+          "provider": "proofline",
+          "retries": 0,
+          "status": "unattempted"
+        },
+        {
+          "attempt_id": null,
+          "case": "07",
+          "counts": null,
+          "detected": [],
+          "missed": [],
+          "problems": [],
+          "provider": "proofline",
+          "retries": 0,
+          "status": "unattempted"
+        },
+        {
+          "attempt_id": null,
+          "case": "08",
+          "counts": null,
+          "detected": [],
+          "missed": [],
+          "problems": [],
+          "provider": "proofline",
+          "retries": 0,
+          "status": "unattempted"
+        },
+        {
+          "attempt_id": null,
+          "case": "H1",
+          "counts": null,
+          "detected": [],
+          "missed": [],
+          "problems": [],
+          "provider": "proofline",
+          "retries": 0,
+          "status": "unattempted"
+        }
+      ],
+      "shared_cases": []
+    },
+    "snapshot": {
+      "cells": [
+        {
+          "attempt_id": null,
+          "case": "04",
+          "counts": null,
+          "detected": [],
+          "missed": [],
+          "problems": [],
+          "provider": "coderabbit",
+          "retries": 0,
+          "status": "unattempted"
+        },
+        {
+          "attempt_id": null,
+          "case": "05",
+          "counts": null,
+          "detected": [],
+          "missed": [],
+          "problems": [],
+          "provider": "coderabbit",
+          "retries": 0,
+          "status": "unattempted"
+        },
+        {
+          "attempt_id": null,
+          "case": "06",
+          "counts": null,
+          "detected": [],
+          "missed": [],
+          "problems": [],
+          "provider": "coderabbit",
+          "retries": 0,
+          "status": "unattempted"
+        },
+        {
+          "attempt_id": null,
+          "case": "04",
+          "counts": null,
+          "detected": [],
+          "missed": [],
+          "problems": [],
+          "provider": "greptile",
+          "retries": 0,
+          "status": "unattempted"
+        },
+        {
+          "attempt_id": null,
+          "case": "05",
+          "counts": null,
+          "detected": [],
+          "missed": [],
+          "problems": [],
+          "provider": "greptile",
+          "retries": 0,
+          "status": "unattempted"
+        },
+        {
+          "attempt_id": null,
+          "case": "06",
+          "counts": null,
+          "detected": [],
+          "missed": [],
+          "problems": [],
+          "provider": "greptile",
+          "retries": 0,
+          "status": "unattempted"
+        },
+        {
+          "attempt_id": null,
+          "case": "04",
+          "counts": null,
+          "detected": [],
+          "missed": [],
+          "problems": [],
+          "provider": "proofline",
+          "retries": 0,
+          "status": "unattempted"
+        },
+        {
+          "attempt_id": null,
+          "case": "05",
+          "counts": null,
+          "detected": [],
+          "missed": [],
+          "problems": [],
+          "provider": "proofline",
+          "retries": 0,
+          "status": "unattempted"
+        },
+        {
+          "attempt_id": null,
+          "case": "06",
+          "counts": null,
+          "detected": [],
+          "missed": [],
+          "problems": [],
+          "provider": "proofline",
+          "retries": 0,
+          "status": "unattempted"
+        }
+      ],
+      "shared_cases": []
+    }
+  },
+  "pilots": [],
+  "repeats": [],
+  "superseded": [],
+  "synthetic_included": false
+}

@@ -1,0 +1,5 @@
+# Files written by the benchmark harness use LF; keep checkouts identical on every OS
+evidence/** text eol=lf
+experiment/** text eol=lf
+results/** text eol=lf
+private/** text eol=lf

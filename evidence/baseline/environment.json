@@ -1,0 +1,8 @@
+{
+  "captured_at_utc": "2026-12-05T15:59:16+00:00",
+  "python": "3.13.0 (tags/v3.13.0:60403a5, Oct  7 2024, 09:38:07) [MSC v.1941 64 bit (AMD64)]",
+  "sqlite": "3.45.3",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "head": "79d03777827b88aa23ee9309ebefab5f9766cd09",
+  "status_porcelain": "?? evidence/\n?? scripts/\n"
+}

@@ -1,0 +1,27 @@
+{
+  "committed_on": "2026-12-29",
+  "files": {
+    "PROGRESS.md": "04c0734c7fcdb5739b89ed935f14f2910c0178fa119d54126594bb9a0d20e5c5",
+    "PROTOCOL.md": "04f05650a76984e479f4fdfa9a5d5f15b907a76cdb7776cc1bd05f1ccde7b794",
+    "REPORT.md": "5dca7cc15fbcd64313501e4a4f3221ddd9d3b370c5c142daebfccc467eb9bcae",
+    "benchmark/probes.py": "a1f279c9e73422c1f1d113b9d34612056c982751e6e8f9700b37499c88030c4c",
+    "docs/ENGINEERING_REVIEW.md": "7e89dc41198402656a9e441af3561f0d4d454fb92723ad07b39b3cb0960d8f77",
+    "docs/INTERVIEW_GUIDE.md": "5ecd8d2c6d47120b34f559939a67241efb67898e02ac070fc34ea50ea21ff30d",
+    "docs/VIDEO_SCRIPT.md": "b99e05620eec49ce8946824f795eb9c019c0b873bf642adadbd34ff68227b72a",
+    "evidence/verification/case-01.json": "46632390166adf8e00f838a56c9a1b550fa86fcd8426532078827987f030ee8b",
+    "evidence/verification/case-02.json": "02975ea49bf173d5f6766687a163a8c6e0ee7e9efb1f95b1dfae7bd32f961903",
+    "evidence/verification/case-03.json": "65993b716201abd51845452d08d48540407037a71c8a9ca652950fdc7b9bd62e",
+    "evidence/verification/case-04.json": "cd348a99508054d72918c6b580d3993bfa090ce8bad745cd9fc602f2289eb5f6",
+    "evidence/verification/case-05.json": "f66c1e3d30f540c064895924d5c0993bdfe2ea36d1a72f1e3d6e6e13166c337a",
+    "evidence/verification/case-06.json": "27d00380ea391799a6c999603cb7f5a22ab4d7235749c902865c647ec9d5a68c",
+    "evidence/verification/case-07.json": "6f1bd904d9afd383f0cfc76be818a88042c96f5bd10e573d0df2dd5f8e8788c4",
+    "evidence/verification/case-08.json": "9577f9bfe416ddac491ca5b02a0a04c2245ac53adc53d44c79f4236cc28a22b3",
+    "evidence/verification/case-H1.json": "2e41c69cb7b9b549fea29ae5c656bd4d1d71402f8f5dfa23b8ab759fb80c598d",
+    "private/RUBRIC.md": "074a0006ca2ec7ce1d55e2218477ed38f4730859d4cb81ff9d765a53202cb0f4",
+    "private/expected.json": "10e8c086735624401a87b317576ff9ef065e46b76421de2a0ad7c2e68dd17831",
+    "tests/test_case_verification.py": "1839f9596f96712f384bb65eecc6a297466c0fea80fa15bf5357be4fa61f6945"
+  },
+  "hash": "SHA-256 of the file text with CRLF normalized to LF (benchmark.store.sha256_file_text)",
+  "reason": "These files state or imply which cases are defective (answer key, ground-truth evidence, probes, and documents that discuss them). They are kept out of the public repository so reviewers that search or index GitHub cannot read them before the measured reviews run.",
+  "release": "after every measured review has reached a terminal state; the released versions of the frozen files must match these hashes (python -m benchmark validate checks this)"
+}

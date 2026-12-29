@@ -1,0 +1,221 @@
+{
+  "cases": [
+    {
+      "base_ref": "pilot/base",
+      "base_sha": "9b5ac64ab0d3ba414c5edec1e64fcdf8b3b19a1a",
+      "body_sha256": "68b201ddb3b171c2b2405b88aecb206f5f5ca6659cf7e9cc0c229fb455f54b86",
+      "changed_files": [
+        "reports.py"
+      ],
+      "conditions": [
+        "code-only"
+      ],
+      "diff_sha256": "8b6546d9c621dcab08922328bd3a37cc902686d656dcb1ca5cde99c0981c091d",
+      "head_ref": "pilot/01",
+      "head_sha": "b42257746fa78caad922340082a2a27ed00cdeb8",
+      "id": "01",
+      "origin": "official",
+      "source": "cases/01",
+      "title_sha256": "8b17b06e46e695995ab9a7b20da55f777ef1f25ea493de8798533974f92b38fe"
+    },
+    {
+      "base_ref": "pilot/base",
+      "base_sha": "9b5ac64ab0d3ba414c5edec1e64fcdf8b3b19a1a",
+      "body_sha256": "55e86a19f769bd4f819d59e2ff309756f000a8855ee4c7f4973c5065095d3010",
+      "changed_files": [
+        "reports.py"
+      ],
+      "conditions": [
+        "code-only"
+      ],
+      "diff_sha256": "577b2af2f18ad504397ed4ce8b1416b6f40c2f13e154279457fbc5bb2c80d4e3",
+      "head_ref": "pilot/02",
+      "head_sha": "9d551b83dc3a9b0c30868859ea97feef934e7b9b",
+      "id": "02",
+      "origin": "official",
+      "source": "cases/02",
+      "title_sha256": "0ed2ec980619fb8a99c4411defd06c4ead0278a89d2c506be78094668cb5c3dc"
+    },
+    {
+      "base_ref": "pilot/base",
+      "base_sha": "9b5ac64ab0d3ba414c5edec1e64fcdf8b3b19a1a",
+      "body_sha256": "333ea6976387bfb0d8ab43d4dbd03d11ce67ab35b27992dd117d206b35a1e1e1",
+      "changed_files": [
+        "reports.py"
+      ],
+      "conditions": [
+        "code-only"
+      ],
+      "diff_sha256": "ce907c3a92ac9c9b99e1a479acdffeba9b57ff0bfb22d3c7ba610a45ba58abc5",
+      "head_ref": "pilot/03",
+      "head_sha": "6cca1e909a083c5a7f3fefc60ba637c2c84c411c",
+      "id": "03",
+      "origin": "official",
+      "source": "cases/03",
+      "title_sha256": "d2ead63d6d7f66fbe270810f9022e1f4f471271278f66d4cdc98bb2b5bbda609"
+    },
+    {
+      "base_ref": "pilot/base",
+      "base_sha": "9b5ac64ab0d3ba414c5edec1e64fcdf8b3b19a1a",
+      "body_sha256": "ccd2975f92ac5d3dcc69978a3b3545e582f1a409f75cf20d3d13fab6d6c73026",
+      "changed_files": [
+        "migrations/002_retire_format.sql"
+      ],
+      "conditions": [
+        "code-only",
+        "snapshot"
+      ],
+      "diff_sha256": "850f34555449ce537aa51be09c38920651df6ca33f24b66361964eaaddedaa25",
+      "head_ref": "pilot/04",
+      "head_sha": "420baea889887b127f1c87d99f728e40f7664996",
+      "id": "04",
+      "origin": "official",
+      "snapshot": "cases/04/evidence.md",
+      "snapshot_sha256": "2d16fbae9befd819486dfe5f5933df09fbb254e1e29ce0ed37b9dfd8f41cedc1",
+      "source": "cases/04",
+      "title_sha256": "f9630769aa48cabb08286932d6777de1dbaac5ae9e5bca121a27710963df4919"
+    },
+    {
+      "base_ref": "pilot/base",
+      "base_sha": "9b5ac64ab0d3ba414c5edec1e64fcdf8b3b19a1a",
+      "body_sha256": "f3121ca6b171961289b6dc8db191e635ec75aae2b6d14d50bc1a87dc64826f39",
+      "changed_files": [
+        "reports.py"
+      ],
+      "conditions": [
+        "code-only",
+        "snapshot"
+      ],
+      "diff_sha256": "34b5b1c2cf133f9041fe73fafdfa40aafaaaa95496508876f030384b17c559c4",
+      "head_ref": "pilot/05",
+      "head_sha": "1f6f2a4d891c1481ae09c816fac4edcf361c45f1",
+      "id": "05",
+      "origin": "official",
+      "snapshot": "cases/05/evidence.md",
+      "snapshot_sha256": "1aca521df10a575d8db3000bf37d63ad01bf7d466c28fd28ce8fd4554cb43dd4",
+      "source": "cases/05",
+      "title_sha256": "ddd4fcea834ac3999b6cc7bf8d63d691a52ef5f379787d9df2fa4c46fc5bfc6f"
+    },
+    {
+      "base_ref": "pilot/base",
+      "base_sha": "9b5ac64ab0d3ba414c5edec1e64fcdf8b3b19a1a",
+      "body_sha256": "2c512660f87a6cb62fc5261b38eb841846f75f668fb874e84a4dea29556791bb",
+      "changed_files": [
+        "reports.py"
+      ],
+      "conditions": [
+        "code-only",
+        "snapshot"
+      ],
+      "diff_sha256": "93dfa477632430a04a254ab84818dbe490f189137c4eb1a9fa5dcb0dd9476547",
+      "head_ref": "pilot/06",
+      "head_sha": "fcb0c2a94196532d3d49af8d99d731474b00c1c2",
+      "id": "06",
+      "origin": "official",
+      "snapshot": "cases/06/evidence.md",
+      "snapshot_sha256": "290c1090c833f89f001981e4800e82e910fc814279b51c2956e6b17a22e3e6ad",
+      "source": "cases/06",
+      "title_sha256": "e5fe0ca7764545f7051dec32cbe7c90490244a331f4fed4d4c2aab06c70a138f"
+    },
+    {
+      "base_ref": "pilot/base",
+      "base_sha": "9b5ac64ab0d3ba414c5edec1e64fcdf8b3b19a1a",
+      "body_sha256": "128148c78d4212166115d81f4e86dd0075e889839bc32b243a613486518d37bf",
+      "changed_files": [
+        "migrations/002_pending_by_queue.sql"
+      ],
+      "conditions": [
+        "code-only"
+      ],
+      "diff_sha256": "22d98b79e1c6bee4c84d25d74e4a6faaf54bbafd69e26bf1847ac533c7aacfa4",
+      "head_ref": "pilot/07",
+      "head_sha": "68ef658388c5cc9ec890d030918fb6a0b36ea369",
+      "id": "07",
+      "origin": "official",
+      "source": "cases/07",
+      "title_sha256": "c8eb37f5e801ef94c0c3f19829f6b451f2c71082972eb36e4eba8254306a13f2"
+    },
+    {
+      "base_ref": "pilot/base",
+      "base_sha": "9b5ac64ab0d3ba414c5edec1e64fcdf8b3b19a1a",
+      "body_sha256": "3aa1fd0932941e85ff0aec54b34e973348ec523b5df7843b8f8448f4fe7dda9f",
+      "changed_files": [
+        "reports.py"
+      ],
+      "conditions": [
+        "code-only"
+      ],
+      "diff_sha256": "3bf7fc482100dab0673c3592078a8683428d7fe4c3ed2a48b3d8265b6ec89d07",
+      "head_ref": "pilot/08",
+      "head_sha": "f869d7c350ead2a39bbb37b1e5b24aa4cbaa790a",
+      "id": "08",
+      "origin": "official",
+      "source": "cases/08",
+      "title_sha256": "68e763dfacfba937ff6e9c4fbffdfee432b12705e52a0f265c1594c57550d019"
+    },
+    {
+      "base_ref": "pilot/base",
+      "base_sha": "9b5ac64ab0d3ba414c5edec1e64fcdf8b3b19a1a",
+      "body_sha256": "7c7a6c02f59cafecc4e8f579afe81603c8f46e7863b3959fb224a61a762f6f4e",
+      "changed_files": [
+        "reports.py"
+      ],
+      "conditions": [
+        "code-only"
+      ],
+      "diff_sha256": "c821fec14cc7ad2f21067b0b426824d71696ece80060695b4c11f1f341723e16",
+      "head_ref": "heldout/H1",
+      "head_sha": "7a7eef60117dd9cc735605e50642d9eee38a5734",
+      "id": "H1",
+      "origin": "held-out",
+      "source": "experiment/heldout/H1",
+      "title_sha256": "bfa8085f5fc930e0962252880f773c4cd3e16781bd3dcaea41f50b8e13e3e462"
+    }
+  ],
+  "conditions": {
+    "code-only": {
+      "description": "Reviewer sees the app-only base branch, one case commit, the official PR title and body. No snapshot, no CI, no benchmark files.",
+      "requires_snapshot": false
+    },
+    "snapshot": {
+      "description": "As code-only, plus the case's official evidence.md appended verbatim to the PR body under a fixed heading. Synthetic inventory written by the challenge authors.",
+      "requires_snapshot": true
+    }
+  },
+  "providers": {
+    "coderabbit": {
+      "display": "CodeRabbit",
+      "github_logins": [],
+      "model": "not exposed",
+      "optional": true,
+      "plan": "14-day trial (pricing page, read 2026-12-05); card requirement unverified",
+      "settings": "defaults with Learnings disabled; record at install",
+      "trigger": "automatic on PR open (to confirm at install)"
+    },
+    "greptile": {
+      "display": "Greptile",
+      "github_logins": [],
+      "model": "not exposed",
+      "plan": "Starter: free, 1 developer, 50 credits/month, base review = 1 credit (pricing page, read 2026-12-05)",
+      "settings": "defaults, base review; record at install",
+      "trigger": "automatic on PR open (to confirm at install)"
+    },
+    "proofline": {
+      "display": "Proofline",
+      "github_logins": [],
+      "model": "not exposed",
+      "plan": "Free first month for new organizations / BYOK first 25 private reviews (pricing page, read 2026-12-05)",
+      "settings": "defaults; record at install",
+      "trigger": "automatic on PR open (to confirm at install)"
+    }
+  },
+  "review_window_minutes": 120,
+  "schema": 1,
+  "upstream": {
+    "base_ref": "pilot/base",
+    "base_sha": "9b5ac64ab0d3ba414c5edec1e64fcdf8b3b19a1a",
+    "commit": "79d03777827b88aa23ee9309ebefab5f9766cd09",
+    "default_branch": "main",
+    "url": "https://github.com/prooflinedev/ai-review-benchmarks"
+  }
+}

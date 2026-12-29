@@ -1,0 +1,13 @@
+{
+  "files": {
+    "PROTOCOL.md": "04f05650a76984e479f4fdfa9a5d5f15b907a76cdb7776cc1bd05f1ccde7b794",
+    "benchmark/probes.py": "a1f279c9e73422c1f1d113b9d34612056c982751e6e8f9700b37499c88030c4c",
+    "experiment/manifest.json": "3cf8234ee0a5492410037f0333fc29606c3fe53861f0de4c322022717a03cace",
+    "private/RUBRIC.md": "074a0006ca2ec7ce1d55e2218477ed38f4730859d4cb81ff9d765a53202cb0f4",
+    "private/expected.json": "10e8c086735624401a87b317576ff9ef065e46b76421de2a0ad7c2e68dd17831"
+  },
+  "frozen_at": "2026-12-05T16:30:00Z",
+  "measured_feedback_seen": false,
+  "note": "experiment/manifest.json is hashed without its providers section (PROTOCOL.md section 6).",
+  "protocol_version": "1.0"
+}
